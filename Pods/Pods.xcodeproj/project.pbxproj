@@ -33,17 +33,17 @@
 		0D3679AC9AAEEAB5AE78DA50F17F1BAA /* Pods-First App.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-First App.release.xcconfig"; sourceTree = "<group>"; };
 		189388BEFE24A79DAA77D4F69484FD4C /* Pods-First App-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-First App-Info.plist"; sourceTree = "<group>"; };
 		18AE62E766ADE21CB5ADDFE18AB10297 /* Pods-First App-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-First App-dummy.m"; sourceTree = "<group>"; };
-		24D23593F38526ED22AF8540D2A283AE /* OTPTextField */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = OTPTextField; path = OTPTextField.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		24D23593F38526ED22AF8540D2A283AE /* OTPTextField.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = OTPTextField.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		29A4A3EA05441B3FE97682E8893C2B13 /* Pods-First App-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-First App-umbrella.h"; sourceTree = "<group>"; };
 		354BD39F155E2098CE90A8B5E178B3DB /* OTPTextField-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "OTPTextField-prefix.pch"; sourceTree = "<group>"; };
 		36D66D20108D054CE1472C614E11215B /* Pods-First App-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-First App-frameworks.sh"; sourceTree = "<group>"; };
 		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		82CC7E8B2D041F5734353053C17DA8F6 /* Pods-First App.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-First App.debug.xcconfig"; sourceTree = "<group>"; };
-		8A5EF0295B733AFB81C28C12D953BCEE /* Pods-First App */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-First App"; path = Pods_First_App.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A5EF0295B733AFB81C28C12D953BCEE /* Pods_First_App.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_First_App.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		92241C0D91D5378D603DB083C9624D60 /* Pods-First App-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-First App-acknowledgements.plist"; sourceTree = "<group>"; };
 		9717FBDF3210A032B368EB76295C5E66 /* OTPTextField.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = OTPTextField.release.xcconfig; sourceTree = "<group>"; };
 		9D0AD1A19981AFDC7DB05C027FD373BE /* OTPTextField.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = OTPTextField.modulemap; sourceTree = "<group>"; };
-		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		9F7B7D3A5593C7DCA3B19E7F139EA9D7 /* OTPTextField-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "OTPTextField-Info.plist"; sourceTree = "<group>"; };
 		BC73B8444E5DA8604132D6B9D0FC84AA /* Pods-First App.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-First App.modulemap"; sourceTree = "<group>"; };
 		C98122F6AE79F3E10A1694A8461962BF /* Pods-First App-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-First App-acknowledgements.markdown"; sourceTree = "<group>"; };
@@ -104,15 +104,14 @@
 				056411995E9AA252CBAF8B7FBEC9B124 /* OTPTextField.m */,
 				8D03EAC7FC201961F9919EE83564D2F7 /* Support Files */,
 			);
-			name = OTPTextField;
 			path = OTPTextField;
 			sourceTree = "<group>";
 		};
 		6C3FFA03097D76088141DEFCD40D1347 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				24D23593F38526ED22AF8540D2A283AE /* OTPTextField */,
-				8A5EF0295B733AFB81C28C12D953BCEE /* Pods-First App */,
+				24D23593F38526ED22AF8540D2A283AE /* OTPTextField.framework */,
+				8A5EF0295B733AFB81C28C12D953BCEE /* Pods_First_App.framework */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -206,7 +205,7 @@
 			);
 			name = "Pods-First App";
 			productName = Pods_First_App;
-			productReference = 8A5EF0295B733AFB81C28C12D953BCEE /* Pods-First App */;
+			productReference = 8A5EF0295B733AFB81C28C12D953BCEE /* Pods_First_App.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		EA60B2566ADC33112DEDA99A3BE0F7AD /* OTPTextField */ = {
@@ -224,7 +223,7 @@
 			);
 			name = OTPTextField;
 			productName = OTPTextField;
-			productReference = 24D23593F38526ED22AF8540D2A283AE /* OTPTextField */;
+			productReference = 24D23593F38526ED22AF8540D2A283AE /* OTPTextField.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
@@ -245,8 +244,6 @@
 				en,
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
-			minimizedProjectReferenceProxies = 0;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 6C3FFA03097D76088141DEFCD40D1347 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
