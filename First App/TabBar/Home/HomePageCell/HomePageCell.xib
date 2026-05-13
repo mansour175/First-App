@@ -26,10 +26,10 @@
                                 </constraints>
                             </imageView>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="Qwr-QM-rDQ">
-                                <rect key="frame" x="111.33333333333333" y="0.0" width="220.66666666666669" height="77"/>
+                                <rect key="frame" x="96" y="0.0" width="236" height="77"/>
                                 <subviews>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="الخبز الفرنسي" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Xl0-lD-OWU">
-                                        <rect key="frame" x="0.0" y="0.0" width="220.66666666666666" height="20"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="236" height="20"/>
                                         <constraints>
                                             <constraint firstAttribute="height" constant="20" id="7F4-IW-uve"/>
                                         </constraints>
@@ -37,9 +37,9 @@
                                         <color key="textColor" red="0.81568627449999997" green="0.50196078430000002" blue="0.1843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                         <nil key="highlightedColor"/>
                                     </label>
-                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="يتميز الخبز الفرنسي بقشرة خارجية رقيقة ومقرمشة، تكون ذهبية اللون." textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="d7s-mi-oGS">
-                                        <rect key="frame" x="0.0" y="20" width="220.66666666666666" height="57"/>
-                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="يتميز الخبز الفرنسي بقشرة خارجية رقيقة ومقرمشة، تكون ذهبية اللون." textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="d7s-mi-oGS">
+                                        <rect key="frame" x="0.0" y="20" width="236" height="57"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                         <color key="textColor" red="0.38823529411764707" green="0.38823529411764707" blue="0.38823529411764707" alpha="1" colorSpace="calibratedRGB"/>
                                         <nil key="highlightedColor"/>
                                     </label>

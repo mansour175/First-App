@@ -6,7 +6,7 @@
 //
 
 import UIKit
-class ViewController: UIViewController {
+class loginVC: UIViewController {
     //MARK: - OutLets
     @IBOutlet weak var countryFlag: UIImageView!
     @IBOutlet weak var changeLangView: UIView!
@@ -23,6 +23,10 @@ class ViewController: UIViewController {
     }
     @IBAction func countryCode(_ sender: UIButton) {
         
+    }
+    @IBAction func goToMyCart(_ sender: Any) {
+         let CartVC = MyCartViewController(nibName: "MyCartViewController", bundle: nil)
+        navigationController?.pushViewController(CartVC, animated: true)
     }
 }
 

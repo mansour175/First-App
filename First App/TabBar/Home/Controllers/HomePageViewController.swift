@@ -11,7 +11,7 @@ class HomePageViewController: UIViewController {
     //MARK: - outlets
     @IBOutlet weak var locationLabel: UILabel!
     @IBOutlet weak var tableView: UITableView!
-    @IBOutlet weak var collectionView: UICollectionView!
+    @IBOutlet weak var PannerCollectionView: UICollectionView!
     @IBOutlet weak var itemNamesCollectionView: UICollectionView!
     @IBOutlet weak var photoPageControl: UIPageControl!
     //MARK: - properties
@@ -21,16 +21,19 @@ class HomePageViewController: UIViewController {
     
     override func viewDidLoad() {
         super.viewDidLoad()
-        
+        //MARK: - AddingTapGesture
+        locationLabel.isUserInteractionEnabled = true
+        let tap = UITapGestureRecognizer(target: self, action: #selector(changeLocation))
+        locationLabel.addGestureRecognizer(tap)
         //MARK: - photoesCollectionView
         photoPageControl.numberOfPages = arrayOfPhotoes.count
         photoPageControl.pageIndicatorTintColor = .gray
         photoPageControl.currentPageIndicatorTintColor = .accent
-        collectionView.isPagingEnabled = true
-        collectionView.showsHorizontalScrollIndicator = false
-        collectionView.delegate = self
-        collectionView.dataSource = self
-        collectionView.register(UINib(nibName: "PhotoCollectionView", bundle: nil), forCellWithReuseIdentifier: "PhotoCollectionView")
+        PannerCollectionView.isPagingEnabled = true
+        PannerCollectionView.showsHorizontalScrollIndicator = false
+        PannerCollectionView.delegate = self
+        PannerCollectionView.dataSource = self
+        PannerCollectionView.register(UINib(nibName: "PhotoCollectionView", bundle: nil), forCellWithReuseIdentifier: "PhotoCollectionView")
         //MARK: - CategoriesCollectionView
         itemNamesCollectionView.delegate = self
         itemNamesCollectionView.dataSource = self
@@ -42,6 +45,10 @@ class HomePageViewController: UIViewController {
         tableView.delegate = self
         tableView.register(UINib(nibName: "HomePageCell", bundle: nil), forCellReuseIdentifier: "HomePageCell")
         
+    }
+    
+    @objc func changeLocation(){
+        locationLabel.textColor = .black
     }
     
 }
@@ -61,7 +68,7 @@ extension HomePageViewController: UITableViewDelegate,UITableViewDataSource{
 extension HomePageViewController:
     UICollectionViewDelegate,UICollectionViewDataSource,UICollectionViewDelegateFlowLayout{
     func scrollViewDidEndDecelerating(_ scrollView: UIScrollView) {
-        if scrollView == self.collectionView{
+        if scrollView == PannerCollectionView{
             let page = Int(scrollView.contentOffset.x / scrollView.frame.width)
             photoPageControl.currentPage = page
         }
@@ -69,7 +76,7 @@ extension HomePageViewController:
     func collectionView(_ collectionView: UICollectionView,
                         layout collectionViewLayout: UICollectionViewLayout,
                         minimumLineSpacingForSectionAt section: Int) -> CGFloat {
-        if collectionView == self.collectionView {
+        if collectionView == PannerCollectionView {
             return 0
         } else{
             return 10
@@ -79,24 +86,24 @@ extension HomePageViewController:
                         layout collectionViewLayout: UICollectionViewLayout,
                         sizeForItemAt indexPath: IndexPath) -> CGSize {
         
-        if collectionView == self.collectionView {
+        if collectionView == PannerCollectionView {
             return CGSize(
-                width: self.collectionView.frame.width,
-                height: self.collectionView.frame.height
+                width: PannerCollectionView.frame.width,
+                height: PannerCollectionView.frame.height
             )
         }
         
         return CGSize(width: 70, height: 45)
     }
     func collectionView(_ collectionView: UICollectionView, numberOfItemsInSection section: Int) -> Int {
-        if collectionView == self.collectionView {
+        if collectionView == PannerCollectionView {
             return arrayOfPhotoes.count
         }else{
             return arrayOfItems.count
         }
     }
     func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
-        if collectionView == self.collectionView {
+        if collectionView == PannerCollectionView {
             guard let photoItem = collectionView.dequeueReusableCell(withReuseIdentifier: "PhotoCollectionView", for: indexPath) as? PhotoCollectionView else {return UICollectionViewCell()}
             return photoItem
         }else{
