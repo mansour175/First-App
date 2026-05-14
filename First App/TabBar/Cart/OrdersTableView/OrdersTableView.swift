@@ -9,8 +9,11 @@ import UIKit
 
 class OrdersTableView: UITableViewCell {
     //MARK: - outlets
+    @IBOutlet weak var itemPhoto: UIImageView!
     @IBOutlet weak var quantityLabel: UILabel!
     
+    @IBOutlet weak var priceContainerView: UIView!
+    @IBOutlet weak var quantityContainerView: UIView!
     
     //MARK: - proberties
     var numOfOders = 1
@@ -18,13 +21,15 @@ class OrdersTableView: UITableViewCell {
     override func awakeFromNib() {
         super.awakeFromNib()
         quantityLabel.text = "\(numOfOders)"
-        // Initialization code
+        configureUI()
     }
-
-    override func setSelected(_ selected: Bool, animated: Bool) {
-        super.setSelected(selected, animated: animated)
-
-        // Configure the view for the selected state
+    
+    private func configureUI(){
+        itemPhoto.layer.cornerRadius = 8
+        quantityLabel.layer.borderWidth = 1
+        quantityLabel.layer.borderColor = UIColor.gray.cgColor
+        priceContainerView.layer.maskedCorners = [.layerMinXMinYCorner,.layerMaxXMaxYCorner]
+        priceContainerView.layer.cornerRadius = 8
     }
     @IBAction func plusTapped(_ sender: Any) {
         numOfOders += 1

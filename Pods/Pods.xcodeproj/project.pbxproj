@@ -7,57 +7,103 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		08B1BBF8D75FA4D63382005BD962860C /* OTPTextField-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = DD39D1EC081B327EDA54F55A717DAA6C /* OTPTextField-dummy.m */; };
-		0A124A7FD5652D5624A83282B14657DD /* OTPTextField.m in Sources */ = {isa = PBXBuildFile; fileRef = 056411995E9AA252CBAF8B7FBEC9B124 /* OTPTextField.m */; };
-		21AEA40589EE276D6A5DC4E8B7CA086B /* Pods-First App-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 18AE62E766ADE21CB5ADDFE18AB10297 /* Pods-First App-dummy.m */; };
-		29418B85019864FEF4F9A8CC66393B32 /* OTPTextField.h in Headers */ = {isa = PBXBuildFile; fileRef = CDAC2AE0EAD3AC46C7437AE182ECFF04 /* OTPTextField.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		3A9E37383F9011C51A772F5C7027E0D6 /* Pods-First App-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 29A4A3EA05441B3FE97682E8893C2B13 /* Pods-First App-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		08B1BBF8D75FA4D63382005BD962860C /* OTPTextField-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 5DD492245A954BD88C289763F127160F /* OTPTextField-dummy.m */; };
+		0A124A7FD5652D5624A83282B14657DD /* OTPTextField.m in Sources */ = {isa = PBXBuildFile; fileRef = C858965302C59F604AF0C26EF845FC1B /* OTPTextField.m */; };
+		257C7E3AAAFE0EC96F2A3A9736FF2923 /* Pods-First App-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 29A4A3EA05441B3FE97682E8893C2B13 /* Pods-First App-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		29418B85019864FEF4F9A8CC66393B32 /* OTPTextField.h in Headers */ = {isa = PBXBuildFile; fileRef = CC79D5203F628780000D38ED4810DF1B /* OTPTextField.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3188934EBBDF372FA16BB9581426CC0D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
 		4E971335C95E57059B181B51F82300C3 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
-		B16BB25AF615428649F1F0047C6D0302 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
-		FDD50BB4EDFD739627DCC404FC21EEA4 /* OTPTextField-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 07E9A9096118472376CDA6F21266C0A5 /* OTPTextField-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		54A0154DE2FFEB174112A4D3B8DF4618 /* CountryPickerView-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 5340F974CC7B37CF88BC753A6A995D59 /* CountryPickerView-dummy.m */; };
+		6384FF7CACFA1EA54154CF83BE4A3F3D /* CountryPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD6758D017371335D31293452AC39622 /* CountryPickerView.swift */; };
+		64EE17EDE9584F1006B7C637BC5C2C86 /* Pods-First App-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 18AE62E766ADE21CB5ADDFE18AB10297 /* Pods-First App-dummy.m */; };
+		659A3C2F97E8FA6B1341A6612D6C9702 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		687D1BA10DF10D5130C3B64D5C42F838 /* Delegate+DataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = C51B2ED73C564F401BA6BE566666AF02 /* Delegate+DataSource.swift */; };
+		696C4CE48739DF34BB956A877109CB78 /* CountryPickerView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 527A91A1DDC1FAF6B5AE05E4C1DF203C /* CountryPickerView.xib */; };
+		6B57CAB5B45E564FECC4B514EB78360F /* Bundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 057600D9AFE80A8FFCAC0C0B88E8ECB9 /* Bundle.swift */; };
+		8BBFED2F8AE6719F852151F699EC8836 /* NibView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2984B1967766AC326204A07D124D3367 /* NibView.swift */; };
+		8DBB93BBAC8585F15BBC8CAAD0A9F62B /* CountryPickerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2795D2591DD8E1AD8330C20649B9853A /* CountryPickerViewController.swift */; };
+		8DD39BA60007593FD2D349560B041D47 /* CountryPickerView-CountryPickerView_CountryPickerView in Resources */ = {isa = PBXBuildFile; fileRef = 920624790A09310F9E506BCF1D4CC9E7 /* CountryPickerView-CountryPickerView_CountryPickerView */; };
+		C92A149954454DD0066C579705D4A50F /* Data in Resources */ = {isa = PBXBuildFile; fileRef = A2A244F11D299F5AA25ADC8AB5C08007 /* Data */; };
+		CBC5A737A277EFF7B507B47F8AED690B /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81F0E061AF8D1C41345A8A9C55786D07 /* Extensions.swift */; };
+		E7219D555F888BE411F99EAE7FBACF5F /* CountryPickerView-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 223DAF6927DD4341CA99C96D2CFA0417 /* CountryPickerView-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F905BA1306B6FE2427A7684D3F8E9DDE /* Images in Resources */ = {isa = PBXBuildFile; fileRef = DFF393F6AFD43FB76488978A33821B06 /* Images */; };
+		FDD50BB4EDFD739627DCC404FC21EEA4 /* OTPTextField-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = D6183C73566D0FD05A2735DC01198214 /* OTPTextField-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		47CCBCED5597809743687D7A53A154D2 /* PBXContainerItemProxy */ = {
+		27D4E12F44105000A6B15EA813025B52 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 43E53E03FD1BE73C8433078A971781F1;
+			remoteInfo = "CountryPickerView-CountryPickerView_CountryPickerView";
+		};
+		A8927511992EC93320AE9B24403DA353 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = EA60B2566ADC33112DEDA99A3BE0F7AD;
 			remoteInfo = OTPTextField;
 		};
+		A9B698B4DB9A8D067A585E34DA79DDB0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 81AA88F2453B4A0E544BF0FB08E13D87;
+			remoteInfo = CountryPickerView;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		056411995E9AA252CBAF8B7FBEC9B124 /* OTPTextField.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OTPTextField.m; path = OTPTextField/OTPTextField.m; sourceTree = "<group>"; };
-		07E9A9096118472376CDA6F21266C0A5 /* OTPTextField-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "OTPTextField-umbrella.h"; sourceTree = "<group>"; };
+		057600D9AFE80A8FFCAC0C0B88E8ECB9 /* Bundle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Bundle.swift; path = CountryPickerView/Bundle.swift; sourceTree = "<group>"; };
+		0866C27F94E6688D9609D56CAFFE9F9E /* OTPTextField.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = OTPTextField.release.xcconfig; sourceTree = "<group>"; };
 		0D3679AC9AAEEAB5AE78DA50F17F1BAA /* Pods-First App.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-First App.release.xcconfig"; sourceTree = "<group>"; };
 		189388BEFE24A79DAA77D4F69484FD4C /* Pods-First App-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-First App-Info.plist"; sourceTree = "<group>"; };
 		18AE62E766ADE21CB5ADDFE18AB10297 /* Pods-First App-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-First App-dummy.m"; sourceTree = "<group>"; };
-		24D23593F38526ED22AF8540D2A283AE /* OTPTextField.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = OTPTextField.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		2008B7AC0527BBD748E4BA2C6196BC5D /* CountryPickerView-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "CountryPickerView-Info.plist"; sourceTree = "<group>"; };
+		223DAF6927DD4341CA99C96D2CFA0417 /* CountryPickerView-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CountryPickerView-umbrella.h"; sourceTree = "<group>"; };
+		24D23593F38526ED22AF8540D2A283AE /* OTPTextField */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = OTPTextField; path = OTPTextField.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		26C1A1F8D6EA5D4BD776678F477E9511 /* CountryPickerView.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = CountryPickerView.modulemap; sourceTree = "<group>"; };
+		2795D2591DD8E1AD8330C20649B9853A /* CountryPickerViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CountryPickerViewController.swift; path = CountryPickerView/CountryPickerViewController.swift; sourceTree = "<group>"; };
+		2984B1967766AC326204A07D124D3367 /* NibView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NibView.swift; path = CountryPickerView/NibView.swift; sourceTree = "<group>"; };
 		29A4A3EA05441B3FE97682E8893C2B13 /* Pods-First App-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-First App-umbrella.h"; sourceTree = "<group>"; };
-		354BD39F155E2098CE90A8B5E178B3DB /* OTPTextField-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "OTPTextField-prefix.pch"; sourceTree = "<group>"; };
+		2A66DDEAF40B7569CE1D7C595DAA42B0 /* OTPTextField.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = OTPTextField.modulemap; sourceTree = "<group>"; };
 		36D66D20108D054CE1472C614E11215B /* Pods-First App-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-First App-frameworks.sh"; sourceTree = "<group>"; };
 		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		4A86A725C3DB5680F13C9CD8516D75BC /* ResourceBundle-CountryPickerView_CountryPickerView-CountryPickerView-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-CountryPickerView_CountryPickerView-CountryPickerView-Info.plist"; sourceTree = "<group>"; };
+		4AD5D22289A9CA3255EDB04888D1C125 /* OTPTextField-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "OTPTextField-Info.plist"; sourceTree = "<group>"; };
+		527A91A1DDC1FAF6B5AE05E4C1DF203C /* CountryPickerView.xib */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file.xib; name = CountryPickerView.xib; path = CountryPickerView/Resources/CountryPickerView.xib; sourceTree = "<group>"; };
+		5340F974CC7B37CF88BC753A6A995D59 /* CountryPickerView-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "CountryPickerView-dummy.m"; sourceTree = "<group>"; };
+		5DD492245A954BD88C289763F127160F /* OTPTextField-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "OTPTextField-dummy.m"; sourceTree = "<group>"; };
+		611C64776F34DD074E14CDC016BA61AD /* CountryPickerView.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CountryPickerView.debug.xcconfig; sourceTree = "<group>"; };
+		61D6BDEC6E77120B56E84A1380AC37BF /* CountryPickerView.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CountryPickerView.release.xcconfig; sourceTree = "<group>"; };
+		81F0E061AF8D1C41345A8A9C55786D07 /* Extensions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Extensions.swift; path = CountryPickerView/Extensions.swift; sourceTree = "<group>"; };
 		82CC7E8B2D041F5734353053C17DA8F6 /* Pods-First App.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-First App.debug.xcconfig"; sourceTree = "<group>"; };
-		8A5EF0295B733AFB81C28C12D953BCEE /* Pods_First_App.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_First_App.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A5EF0295B733AFB81C28C12D953BCEE /* Pods-First App */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-First App"; path = Pods_First_App.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		920624790A09310F9E506BCF1D4CC9E7 /* CountryPickerView-CountryPickerView_CountryPickerView */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "CountryPickerView-CountryPickerView_CountryPickerView"; path = CountryPickerView_CountryPickerView.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		92241C0D91D5378D603DB083C9624D60 /* Pods-First App-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-First App-acknowledgements.plist"; sourceTree = "<group>"; };
-		9717FBDF3210A032B368EB76295C5E66 /* OTPTextField.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = OTPTextField.release.xcconfig; sourceTree = "<group>"; };
-		9D0AD1A19981AFDC7DB05C027FD373BE /* OTPTextField.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = OTPTextField.modulemap; sourceTree = "<group>"; };
-		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		9F7B7D3A5593C7DCA3B19E7F139EA9D7 /* OTPTextField-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "OTPTextField-Info.plist"; sourceTree = "<group>"; };
+		9713EF974C74456257C41F9F83619143 /* OTPTextField.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = OTPTextField.debug.xcconfig; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A2A244F11D299F5AA25ADC8AB5C08007 /* Data */ = {isa = PBXFileReference; includeInIndex = 1; name = Data; path = CountryPickerView/Resources/Data; sourceTree = "<group>"; };
 		BC73B8444E5DA8604132D6B9D0FC84AA /* Pods-First App.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-First App.modulemap"; sourceTree = "<group>"; };
+		BD6758D017371335D31293452AC39622 /* CountryPickerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CountryPickerView.swift; path = CountryPickerView/CountryPickerView.swift; sourceTree = "<group>"; };
+		C51B2ED73C564F401BA6BE566666AF02 /* Delegate+DataSource.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Delegate+DataSource.swift"; path = "CountryPickerView/Delegate+DataSource.swift"; sourceTree = "<group>"; };
+		C858965302C59F604AF0C26EF845FC1B /* OTPTextField.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OTPTextField.m; path = OTPTextField/OTPTextField.m; sourceTree = "<group>"; };
 		C98122F6AE79F3E10A1694A8461962BF /* Pods-First App-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-First App-acknowledgements.markdown"; sourceTree = "<group>"; };
-		CDAC2AE0EAD3AC46C7437AE182ECFF04 /* OTPTextField.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OTPTextField.h; path = OTPTextField/OTPTextField.h; sourceTree = "<group>"; };
-		D945455A9E56210FEACD8A5F452FA46D /* OTPTextField.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = OTPTextField.debug.xcconfig; sourceTree = "<group>"; };
-		DD39D1EC081B327EDA54F55A717DAA6C /* OTPTextField-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "OTPTextField-dummy.m"; sourceTree = "<group>"; };
+		CC79D5203F628780000D38ED4810DF1B /* OTPTextField.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OTPTextField.h; path = OTPTextField/OTPTextField.h; sourceTree = "<group>"; };
+		D58E736356D48E0A1ACAAE5F7489E22B /* CountryPickerView */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = CountryPickerView; path = CountryPickerView.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D6183C73566D0FD05A2735DC01198214 /* OTPTextField-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "OTPTextField-umbrella.h"; sourceTree = "<group>"; };
+		DFF393F6AFD43FB76488978A33821B06 /* Images */ = {isa = PBXFileReference; includeInIndex = 1; name = Images; path = CountryPickerView/Resources/Images; sourceTree = "<group>"; };
+		E4A58C1F9170919EFD89FD7B2F0C8FAA /* OTPTextField-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "OTPTextField-prefix.pch"; sourceTree = "<group>"; };
+		FF5BAC133728D5A47A44AED032AA7C2C /* CountryPickerView-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CountryPickerView-prefix.pch"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		E3B6FFEFA365128369D400466CE7FB2A /* Frameworks */ = {
+		2CAE50E50A762E6C7951FA9CEA869C16 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B16BB25AF615428649F1F0047C6D0302 /* Foundation.framework in Frameworks */,
+				659A3C2F97E8FA6B1341A6612D6C9702 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -66,6 +112,21 @@
 			buildActionMask = 2147483647;
 			files = (
 				4E971335C95E57059B181B51F82300C3 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F52635326429D2EB8DD924955B57D516 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3188934EBBDF372FA16BB9581426CC0D /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F53B67703D034DBC5664C7AFD36051A0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -89,46 +150,67 @@
 			path = "Target Support Files/Pods-First App";
 			sourceTree = "<group>";
 		};
-		3964113F55788D89A5D6D0A1C5DA47F7 /* Pods */ = {
+		1FF96CD5564FC6DF75AEAB1E49DFD3FB /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				528BBBF9998AD2A0C0EA212BF5D64459 /* OTPTextField */,
-			);
-			name = Pods;
-			sourceTree = "<group>";
-		};
-		528BBBF9998AD2A0C0EA212BF5D64459 /* OTPTextField */ = {
-			isa = PBXGroup;
-			children = (
-				CDAC2AE0EAD3AC46C7437AE182ECFF04 /* OTPTextField.h */,
-				056411995E9AA252CBAF8B7FBEC9B124 /* OTPTextField.m */,
-				8D03EAC7FC201961F9919EE83564D2F7 /* Support Files */,
-			);
-			path = OTPTextField;
-			sourceTree = "<group>";
-		};
-		6C3FFA03097D76088141DEFCD40D1347 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				24D23593F38526ED22AF8540D2A283AE /* OTPTextField.framework */,
-				8A5EF0295B733AFB81C28C12D953BCEE /* Pods_First_App.framework */,
+				D58E736356D48E0A1ACAAE5F7489E22B /* CountryPickerView */,
+				920624790A09310F9E506BCF1D4CC9E7 /* CountryPickerView-CountryPickerView_CountryPickerView */,
+				24D23593F38526ED22AF8540D2A283AE /* OTPTextField */,
+				8A5EF0295B733AFB81C28C12D953BCEE /* Pods-First App */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		8D03EAC7FC201961F9919EE83564D2F7 /* Support Files */ = {
+		348D5407EBB280ECDE65223EA0DE0047 /* OTPTextField */ = {
 			isa = PBXGroup;
 			children = (
-				9D0AD1A19981AFDC7DB05C027FD373BE /* OTPTextField.modulemap */,
-				DD39D1EC081B327EDA54F55A717DAA6C /* OTPTextField-dummy.m */,
-				9F7B7D3A5593C7DCA3B19E7F139EA9D7 /* OTPTextField-Info.plist */,
-				354BD39F155E2098CE90A8B5E178B3DB /* OTPTextField-prefix.pch */,
-				07E9A9096118472376CDA6F21266C0A5 /* OTPTextField-umbrella.h */,
-				D945455A9E56210FEACD8A5F452FA46D /* OTPTextField.debug.xcconfig */,
-				9717FBDF3210A032B368EB76295C5E66 /* OTPTextField.release.xcconfig */,
+				CC79D5203F628780000D38ED4810DF1B /* OTPTextField.h */,
+				C858965302C59F604AF0C26EF845FC1B /* OTPTextField.m */,
+				E13D0BD406EFF4DE28FAC74B7E69C193 /* Support Files */,
+			);
+			name = OTPTextField;
+			path = OTPTextField;
+			sourceTree = "<group>";
+		};
+		4A85C705B6A6F88A959C55902AFB028C /* CountryPickerView */ = {
+			isa = PBXGroup;
+			children = (
+				057600D9AFE80A8FFCAC0C0B88E8ECB9 /* Bundle.swift */,
+				BD6758D017371335D31293452AC39622 /* CountryPickerView.swift */,
+				2795D2591DD8E1AD8330C20649B9853A /* CountryPickerViewController.swift */,
+				C51B2ED73C564F401BA6BE566666AF02 /* Delegate+DataSource.swift */,
+				81F0E061AF8D1C41345A8A9C55786D07 /* Extensions.swift */,
+				2984B1967766AC326204A07D124D3367 /* NibView.swift */,
+				E45E24C5763D26D6C67BD65D077F6054 /* Resources */,
+				9C16DB78BE06DDB5A69AB0D6CA89375A /* Support Files */,
+			);
+			name = CountryPickerView;
+			path = CountryPickerView;
+			sourceTree = "<group>";
+		};
+		7A3F022071851E4DECB63252CA22AA96 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				4A85C705B6A6F88A959C55902AFB028C /* CountryPickerView */,
+				348D5407EBB280ECDE65223EA0DE0047 /* OTPTextField */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		9C16DB78BE06DDB5A69AB0D6CA89375A /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				26C1A1F8D6EA5D4BD776678F477E9511 /* CountryPickerView.modulemap */,
+				5340F974CC7B37CF88BC753A6A995D59 /* CountryPickerView-dummy.m */,
+				2008B7AC0527BBD748E4BA2C6196BC5D /* CountryPickerView-Info.plist */,
+				FF5BAC133728D5A47A44AED032AA7C2C /* CountryPickerView-prefix.pch */,
+				223DAF6927DD4341CA99C96D2CFA0417 /* CountryPickerView-umbrella.h */,
+				611C64776F34DD074E14CDC016BA61AD /* CountryPickerView.debug.xcconfig */,
+				61D6BDEC6E77120B56E84A1380AC37BF /* CountryPickerView.release.xcconfig */,
+				4A86A725C3DB5680F13C9CD8516D75BC /* ResourceBundle-CountryPickerView_CountryPickerView-CountryPickerView-Info.plist */,
 			);
 			name = "Support Files";
-			path = "../Target Support Files/OTPTextField";
+			path = "../Target Support Files/CountryPickerView";
 			sourceTree = "<group>";
 		};
 		CE577D4F104AA67EB6B116DBB5053963 /* Targets Support Files */ = {
@@ -144,8 +226,8 @@
 			children = (
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
 				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
-				3964113F55788D89A5D6D0A1C5DA47F7 /* Pods */,
-				6C3FFA03097D76088141DEFCD40D1347 /* Products */,
+				7A3F022071851E4DECB63252CA22AA96 /* Pods */,
+				1FF96CD5564FC6DF75AEAB1E49DFD3FB /* Products */,
 				CE577D4F104AA67EB6B116DBB5053963 /* Targets Support Files */,
 			);
 			sourceTree = "<group>";
@@ -156,6 +238,31 @@
 				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E13D0BD406EFF4DE28FAC74B7E69C193 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				2A66DDEAF40B7569CE1D7C595DAA42B0 /* OTPTextField.modulemap */,
+				5DD492245A954BD88C289763F127160F /* OTPTextField-dummy.m */,
+				4AD5D22289A9CA3255EDB04888D1C125 /* OTPTextField-Info.plist */,
+				E4A58C1F9170919EFD89FD7B2F0C8FAA /* OTPTextField-prefix.pch */,
+				D6183C73566D0FD05A2735DC01198214 /* OTPTextField-umbrella.h */,
+				9713EF974C74456257C41F9F83619143 /* OTPTextField.debug.xcconfig */,
+				0866C27F94E6688D9609D56CAFFE9F9E /* OTPTextField.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/OTPTextField";
+			sourceTree = "<group>";
+		};
+		E45E24C5763D26D6C67BD65D077F6054 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				527A91A1DDC1FAF6B5AE05E4C1DF203C /* CountryPickerView.xib */,
+				A2A244F11D299F5AA25ADC8AB5C08007 /* Data */,
+				DFF393F6AFD43FB76488978A33821B06 /* Images */,
+			);
+			name = Resources;
 			sourceTree = "<group>";
 		};
 		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
@@ -169,11 +276,19 @@
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
-		734191EA5E9E9E85208F3BB1A67029D6 /* Headers */ = {
+		10BA2334451157EFB1D472D912C4A175 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3A9E37383F9011C51A772F5C7027E0D6 /* Pods-First App-umbrella.h in Headers */,
+				E7219D555F888BE411F99EAE7FBACF5F /* CountryPickerView-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5D2283C500315BE52EFB0FBB5DCC028D /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				257C7E3AAAFE0EC96F2A3A9736FF2923 /* Pods-First App-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -189,23 +304,60 @@
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
-		6F4E3FB49E7A80BD9BA6902CA80B25E2 /* Pods-First App */ = {
+		43E53E03FD1BE73C8433078A971781F1 /* CountryPickerView-CountryPickerView_CountryPickerView */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 93C6A055DFD28E672AD7F04C9C289049 /* Build configuration list for PBXNativeTarget "Pods-First App" */;
+			buildConfigurationList = D8EEC1C1B7EB668EEB376B185EAED9B9 /* Build configuration list for PBXNativeTarget "CountryPickerView-CountryPickerView_CountryPickerView" */;
 			buildPhases = (
-				734191EA5E9E9E85208F3BB1A67029D6 /* Headers */,
-				F1CF47DAB3D430C701419A9091342596 /* Sources */,
-				E3B6FFEFA365128369D400466CE7FB2A /* Frameworks */,
-				6265F56BA9063ED060CC671570DD1DCF /* Resources */,
+				AB4C2169AF79FF303C6D317E31AEF4FF /* Sources */,
+				F53B67703D034DBC5664C7AFD36051A0 /* Frameworks */,
+				B940CB297CBAB250A137711A79334BCB /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				691E29EEAF87DAE1DF207981ACE279CD /* PBXTargetDependency */,
+			);
+			name = "CountryPickerView-CountryPickerView_CountryPickerView";
+			productName = CountryPickerView_CountryPickerView;
+			productReference = 920624790A09310F9E506BCF1D4CC9E7 /* CountryPickerView-CountryPickerView_CountryPickerView */;
+			productType = "com.apple.product-type.bundle";
+		};
+		6F4E3FB49E7A80BD9BA6902CA80B25E2 /* Pods-First App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C7FBEC2E3E3A22B4F1B30F016B90E0ED /* Build configuration list for PBXNativeTarget "Pods-First App" */;
+			buildPhases = (
+				5D2283C500315BE52EFB0FBB5DCC028D /* Headers */,
+				4CA4790B3C33E3B6E2A65F3C0C6B9314 /* Sources */,
+				F52635326429D2EB8DD924955B57D516 /* Frameworks */,
+				E6D915EE42AA3FD90B2092C39CFEB801 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				81BA1FE86C35E12B99FAD996B6133A1E /* PBXTargetDependency */,
+				1742D088C69E01B46C2B13B8E997C72D /* PBXTargetDependency */,
 			);
 			name = "Pods-First App";
 			productName = Pods_First_App;
-			productReference = 8A5EF0295B733AFB81C28C12D953BCEE /* Pods_First_App.framework */;
+			productReference = 8A5EF0295B733AFB81C28C12D953BCEE /* Pods-First App */;
+			productType = "com.apple.product-type.framework";
+		};
+		81AA88F2453B4A0E544BF0FB08E13D87 /* CountryPickerView */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D2873C06089D8086FBAB0E68DA5F0634 /* Build configuration list for PBXNativeTarget "CountryPickerView" */;
+			buildPhases = (
+				10BA2334451157EFB1D472D912C4A175 /* Headers */,
+				99CAC1D3DFDB121245C0915365C1C4BF /* Sources */,
+				2CAE50E50A762E6C7951FA9CEA869C16 /* Frameworks */,
+				223395802E0F01A64E82E8B89B4F8667 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4338E91BA7217FDDECE3600D35696A0D /* PBXTargetDependency */,
+			);
+			name = CountryPickerView;
+			productName = CountryPickerView;
+			productReference = D58E736356D48E0A1ACAAE5F7489E22B /* CountryPickerView */;
 			productType = "com.apple.product-type.framework";
 		};
 		EA60B2566ADC33112DEDA99A3BE0F7AD /* OTPTextField */ = {
@@ -223,7 +375,7 @@
 			);
 			name = OTPTextField;
 			productName = OTPTextField;
-			productReference = 24D23593F38526ED22AF8540D2A283AE /* OTPTextField.framework */;
+			productReference = 24D23593F38526ED22AF8540D2A283AE /* OTPTextField */;
 			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
@@ -244,10 +396,14 @@
 				en,
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
-			productRefGroup = 6C3FFA03097D76088141DEFCD40D1347 /* Products */;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1FF96CD5564FC6DF75AEAB1E49DFD3FB /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
+				81AA88F2453B4A0E544BF0FB08E13D87 /* CountryPickerView */,
+				43E53E03FD1BE73C8433078A971781F1 /* CountryPickerView-CountryPickerView_CountryPickerView */,
 				EA60B2566ADC33112DEDA99A3BE0F7AD /* OTPTextField */,
 				6F4E3FB49E7A80BD9BA6902CA80B25E2 /* Pods-First App */,
 			);
@@ -255,7 +411,25 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		6265F56BA9063ED060CC671570DD1DCF /* Resources */ = {
+		223395802E0F01A64E82E8B89B4F8667 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8DD39BA60007593FD2D349560B041D47 /* CountryPickerView-CountryPickerView_CountryPickerView in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B940CB297CBAB250A137711A79334BCB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				696C4CE48739DF34BB956A877109CB78 /* CountryPickerView.xib in Resources */,
+				C92A149954454DD0066C579705D4A50F /* Data in Resources */,
+				F905BA1306B6FE2427A7684D3F8E9DDE /* Images in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6D915EE42AA3FD90B2092C39CFEB801 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -281,29 +455,176 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		F1CF47DAB3D430C701419A9091342596 /* Sources */ = {
+		4CA4790B3C33E3B6E2A65F3C0C6B9314 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				21AEA40589EE276D6A5DC4E8B7CA086B /* Pods-First App-dummy.m in Sources */,
+				64EE17EDE9584F1006B7C637BC5C2C86 /* Pods-First App-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99CAC1D3DFDB121245C0915365C1C4BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6B57CAB5B45E564FECC4B514EB78360F /* Bundle.swift in Sources */,
+				6384FF7CACFA1EA54154CF83BE4A3F3D /* CountryPickerView.swift in Sources */,
+				54A0154DE2FFEB174112A4D3B8DF4618 /* CountryPickerView-dummy.m in Sources */,
+				8DBB93BBAC8585F15BBC8CAAD0A9F62B /* CountryPickerViewController.swift in Sources */,
+				687D1BA10DF10D5130C3B64D5C42F838 /* Delegate+DataSource.swift in Sources */,
+				CBC5A737A277EFF7B507B47F8AED690B /* Extensions.swift in Sources */,
+				8BBFED2F8AE6719F852151F699EC8836 /* NibView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AB4C2169AF79FF303C6D317E31AEF4FF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		691E29EEAF87DAE1DF207981ACE279CD /* PBXTargetDependency */ = {
+		1742D088C69E01B46C2B13B8E997C72D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = OTPTextField;
 			target = EA60B2566ADC33112DEDA99A3BE0F7AD /* OTPTextField */;
-			targetProxy = 47CCBCED5597809743687D7A53A154D2 /* PBXContainerItemProxy */;
+			targetProxy = A8927511992EC93320AE9B24403DA353 /* PBXContainerItemProxy */;
+		};
+		4338E91BA7217FDDECE3600D35696A0D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "CountryPickerView-CountryPickerView_CountryPickerView";
+			target = 43E53E03FD1BE73C8433078A971781F1 /* CountryPickerView-CountryPickerView_CountryPickerView */;
+			targetProxy = 27D4E12F44105000A6B15EA813025B52 /* PBXContainerItemProxy */;
+		};
+		81BA1FE86C35E12B99FAD996B6133A1E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CountryPickerView;
+			target = 81AA88F2453B4A0E544BF0FB08E13D87 /* CountryPickerView */;
+			targetProxy = A9B698B4DB9A8D067A585E34DA79DDB0 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		13CCD77158EC608EAB56E59107BD79D8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 82CC7E8B2D041F5734353053C17DA8F6 /* Pods-First App.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-First App/Pods-First App-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-First App/Pods-First App.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		2E9F75A50214266BDDB56A13FF03C958 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 61D6BDEC6E77120B56E84A1380AC37BF /* CountryPickerView.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/CountryPickerView/CountryPickerView-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/CountryPickerView/CountryPickerView-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/CountryPickerView/CountryPickerView.modulemap";
+				PRODUCT_MODULE_NAME = CountryPickerView;
+				PRODUCT_NAME = CountryPickerView;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		557E77AF135F72E467E43864069DBE7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 611C64776F34DD074E14CDC016BA61AD /* CountryPickerView.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/CountryPickerView/CountryPickerView-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/CountryPickerView/CountryPickerView-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/CountryPickerView/CountryPickerView.modulemap";
+				PRODUCT_MODULE_NAME = CountryPickerView;
+				PRODUCT_NAME = CountryPickerView;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
 		8AB5E90504A4E855C0979F78179A02D4 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = D945455A9E56210FEACD8A5F452FA46D /* OTPTextField.debug.xcconfig */;
+			baseConfigurationReference = 9713EF974C74456257C41F9F83619143 /* OTPTextField.debug.xcconfig */;
 			buildSettings = {
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
@@ -401,7 +722,7 @@
 			};
 			name = Release;
 		};
-		C2FB7C95AF55DF8E6B17F68266ED45DB /* Release */ = {
+		C2EF5F4CE53915BE0F79D1B02233DC66 /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 0D3679AC9AAEEAB5AE78DA50F17F1BAA /* Pods-First App.release.xcconfig */;
 			buildSettings = {
@@ -441,42 +762,21 @@
 			};
 			name = Release;
 		};
-		E3ED3185092DC2701F723C7BA00A9C3D /* Debug */ = {
+		C90DF65DA36610A896D2F644500E0A7F /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 82CC7E8B2D041F5734353053C17DA8F6 /* Pods-First App.debug.xcconfig */;
+			baseConfigurationReference = 611C64776F34DD074E14CDC016BA61AD /* CountryPickerView.debug.xcconfig */;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/CountryPickerView";
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				INFOPLIST_FILE = "Target Support Files/Pods-First App/Pods-First App-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IBSC_MODULE = CountryPickerView;
+				INFOPLIST_FILE = "Target Support Files/CountryPickerView/ResourceBundle-CountryPickerView_CountryPickerView-CountryPickerView-Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-First App/Pods-First App.modulemap";
-				OTHER_LDFLAGS = "";
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				PRODUCT_NAME = CountryPickerView_CountryPickerView;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
+				WRAPPER_EXTENSION = bundle;
 			};
 			name = Debug;
 		};
@@ -548,7 +848,7 @@
 		};
 		EDD7CFE825A0FBA585F24EA810643ECF /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 9717FBDF3210A032B368EB76295C5E66 /* OTPTextField.release.xcconfig */;
+			baseConfigurationReference = 0866C27F94E6688D9609D56CAFFE9F9E /* OTPTextField.release.xcconfig */;
 			buildSettings = {
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
@@ -585,6 +885,24 @@
 			};
 			name = Release;
 		};
+		FCAC98860FF1D070FE9198B7A8479852 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 61D6BDEC6E77120B56E84A1380AC37BF /* CountryPickerView.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/CountryPickerView";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IBSC_MODULE = CountryPickerView;
+				INFOPLIST_FILE = "Target Support Files/CountryPickerView/ResourceBundle-CountryPickerView_CountryPickerView-CountryPickerView-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = CountryPickerView_CountryPickerView;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -597,20 +915,38 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		93C6A055DFD28E672AD7F04C9C289049 /* Build configuration list for PBXNativeTarget "Pods-First App" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				E3ED3185092DC2701F723C7BA00A9C3D /* Debug */,
-				C2FB7C95AF55DF8E6B17F68266ED45DB /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		A3EE0E944670B5CA710DB30F3E7EC510 /* Build configuration list for PBXNativeTarget "OTPTextField" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8AB5E90504A4E855C0979F78179A02D4 /* Debug */,
 				EDD7CFE825A0FBA585F24EA810643ECF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C7FBEC2E3E3A22B4F1B30F016B90E0ED /* Build configuration list for PBXNativeTarget "Pods-First App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13CCD77158EC608EAB56E59107BD79D8 /* Debug */,
+				C2EF5F4CE53915BE0F79D1B02233DC66 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D2873C06089D8086FBAB0E68DA5F0634 /* Build configuration list for PBXNativeTarget "CountryPickerView" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				557E77AF135F72E467E43864069DBE7C /* Debug */,
+				2E9F75A50214266BDDB56A13FF03C958 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D8EEC1C1B7EB668EEB376B185EAED9B9 /* Build configuration list for PBXNativeTarget "CountryPickerView-CountryPickerView_CountryPickerView" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C90DF65DA36610A896D2F644500E0A7F /* Debug */,
+				FCAC98860FF1D070FE9198B7A8479852 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

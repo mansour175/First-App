@@ -1,16 +1,20 @@
 PODS:
+  - CountryPickerView (3.3.0)
   - OTPTextField (1.1.5)
 
 DEPENDENCIES:
+  - CountryPickerView
   - OTPTextField
 
 SPEC REPOS:
   trunk:
+    - CountryPickerView
     - OTPTextField
 
 SPEC CHECKSUMS:
+  CountryPickerView: 6322ada32a80b0cd721b0267282a5c24f406f263
   OTPTextField: 9d35010a6356972471298aea37bf8d6d5f9974f7
 
-PODFILE CHECKSUM: 60e56e44989865c8bda222f143434f7a2c5efe0f
+PODFILE CHECKSUM: 40e3219ede2bf6dddeaf578275be0eab1e8d03d8
 
 COCOAPODS: 1.16.2

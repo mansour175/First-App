@@ -5,20 +5,28 @@
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
         <capability name="Named colors" minToolsVersion="9.0"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <objects>
-        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="OrdersTableView" customModule="First_App" customModuleProvider="target">
+            <connections>
+                <outlet property="itemPhoto" destination="jtu-Qb-Raw" id="jEw-Gd-NrC"/>
+                <outlet property="priceContainerView" destination="0Nw-1R-QFh" id="Vdo-am-d2V"/>
+                <outlet property="quantityContainerView" destination="5nO-Oi-vAg" id="YEL-fJ-jcm"/>
+                <outlet property="quantityLabel" destination="Gko-Xi-lkg" id="jbk-bd-AYK"/>
+            </connections>
+        </placeholder>
         <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
         <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="OrdersTableView" rowHeight="135" id="KGk-i7-Jjw" customClass="OrdersTableView" customModule="First_App" customModuleProvider="target">
-            <rect key="frame" x="0.0" y="0.0" width="423" height="135"/>
+            <rect key="frame" x="0.0" y="0.0" width="437" height="135"/>
             <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
             <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
-                <rect key="frame" x="0.0" y="0.0" width="423" height="135"/>
+                <rect key="frame" x="0.0" y="0.0" width="437" height="135"/>
                 <autoresizingMask key="autoresizingMask"/>
                 <subviews>
                     <stackView opaque="NO" contentMode="scaleToFill" alignment="top" translatesAutoresizingMaskIntoConstraints="NO" id="8UG-8j-xRM">
-                        <rect key="frame" x="68.666666666666657" y="8" width="346.33333333333337" height="79"/>
+                        <rect key="frame" x="82.666666666666657" y="8" width="346.33333333333337" height="79"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="oSv-4n-cem">
                                 <rect key="frame" x="0.0" y="0.0" width="266.33333333333331" height="64"/>
@@ -47,50 +55,60 @@
                         </subviews>
                     </stackView>
                     <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="UTG-V3-kd3">
-                        <rect key="frame" x="159.66666666666666" y="95" width="103.99999999999997" height="32"/>
+                        <rect key="frame" x="166.66666666666666" y="95" width="103.99999999999997" height="32"/>
                         <subviews>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="n4z-DO-CRn">
                                 <rect key="frame" x="0.0" y="0.0" width="32" height="32"/>
-                                <color key="backgroundColor" name="AccentColor"/>
                                 <constraints>
                                     <constraint firstAttribute="width" secondItem="n4z-DO-CRn" secondAttribute="height" multiplier="1:1" id="rcf-R6-IOF"/>
                                 </constraints>
                                 <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="plain" image="minus" catalog="system">
+                                <buttonConfiguration key="configuration" style="plain" image="minusButton">
                                     <color key="baseForegroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
                                 </buttonConfiguration>
                                 <connections>
+                                    <action selector="minusTapped:" destination="-1" eventType="touchUpInside" id="jdv-6k-ItL"/>
                                     <action selector="minusTapped:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="tDm-X2-u7o"/>
                                 </connections>
                             </button>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="K1D-gH-rWI">
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="5nO-Oi-vAg">
                                 <rect key="frame" x="36" y="0.0" width="32" height="32"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                <color key="textColor" red="0.81568627449999997" green="0.50196078430000002" blue="0.1843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                <nil key="highlightedColor"/>
-                            </label>
-                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xZf-TY-Jmc">
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="1" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Gko-Xi-lkg">
+                                        <rect key="frame" x="12.333333333333343" y="7" width="7" height="18"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstItem="Gko-Xi-lkg" firstAttribute="centerX" secondItem="5nO-Oi-vAg" secondAttribute="centerX" id="cWX-qb-vpD"/>
+                                    <constraint firstItem="Gko-Xi-lkg" firstAttribute="centerY" secondItem="5nO-Oi-vAg" secondAttribute="centerY" id="e0x-uK-aNG"/>
+                                </constraints>
+                            </view>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xZf-TY-Jmc">
                                 <rect key="frame" x="72" y="0.0" width="32" height="32"/>
-                                <color key="backgroundColor" name="AccentColor"/>
                                 <constraints>
                                     <constraint firstAttribute="height" constant="32" id="7A2-iA-fdQ"/>
                                     <constraint firstAttribute="width" secondItem="xZf-TY-Jmc" secondAttribute="height" multiplier="1:1" id="hg1-tn-H2p"/>
                                 </constraints>
                                 <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="plain" image="plus" catalog="system">
+                                <buttonConfiguration key="configuration" style="plain" image="plusButton">
                                     <color key="baseForegroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
                                 </buttonConfiguration>
                                 <connections>
+                                    <action selector="plusTapped:" destination="-1" eventType="touchUpInside" id="Da5-uX-1qS"/>
                                     <action selector="plusTapped:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="nP3-Vp-lEC"/>
                                 </connections>
                             </button>
                         </subviews>
                     </stackView>
                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="0Nw-1R-QFh">
-                        <rect key="frame" x="7.9999999999999964" y="8" width="52.666666666666657" height="32"/>
+                        <rect key="frame" x="8" y="8" width="66.666666666666671" height="32"/>
                         <subviews>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="20ر.س" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6xO-3u-m57">
-                                <rect key="frame" x="4" y="7" width="44.666666666666664" height="18"/>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="20ر.س" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6xO-3u-m57">
+                                <rect key="frame" x="3.9999999999999964" y="7" width="58.666666666666657" height="18"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
@@ -98,10 +116,10 @@
                         </subviews>
                         <color key="backgroundColor" name="AccentColor"/>
                         <constraints>
-                            <constraint firstItem="6xO-3u-m57" firstAttribute="centerY" secondItem="0Nw-1R-QFh" secondAttribute="centerY" id="3Xl-tn-OxS"/>
-                            <constraint firstAttribute="trailing" secondItem="6xO-3u-m57" secondAttribute="trailing" constant="4" id="gFM-NQ-vMs"/>
+                            <constraint firstItem="6xO-3u-m57" firstAttribute="centerX" secondItem="0Nw-1R-QFh" secondAttribute="centerX" id="LlI-fj-Nw3"/>
+                            <constraint firstAttribute="trailing" secondItem="6xO-3u-m57" secondAttribute="trailing" constant="4" id="Wyf-gH-S30"/>
+                            <constraint firstItem="6xO-3u-m57" firstAttribute="centerY" secondItem="0Nw-1R-QFh" secondAttribute="centerY" id="ef3-gF-7wH"/>
                             <constraint firstAttribute="height" constant="32" id="qPw-GK-jkt"/>
-                            <constraint firstItem="6xO-3u-m57" firstAttribute="centerX" secondItem="0Nw-1R-QFh" secondAttribute="centerX" id="wHp-Q9-B2y"/>
                         </constraints>
                     </view>
                 </subviews>
@@ -119,130 +137,23 @@
             </tableViewCellContentView>
             <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
             <connections>
-                <outlet property="quantityLabel" destination="K1D-gH-rWI" id="LEm-8u-Now"/>
+                <outlet property="itemPhoto" destination="jtu-Qb-Raw" id="t2k-eF-qkn"/>
+                <outlet property="priceContainerView" destination="0Nw-1R-QFh" id="f4z-7c-Dfv"/>
+                <outlet property="quantityContainerView" destination="5nO-Oi-vAg" id="leI-aN-RFZ"/>
+                <outlet property="quantityLabel" destination="Gko-Xi-lkg" id="hnW-qe-GB7"/>
             </connections>
-            <point key="canvasLocation" x="-226.71755725190837" y="137.67605633802819"/>
-        </tableViewCell>
-        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="OrdersTableView" rowHeight="135" id="YbZ-xK-TwE" customClass="OrdersTableView" customModule="First_App" customModuleProvider="target">
-            <rect key="frame" x="0.0" y="0.0" width="423" height="135"/>
-            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="YbZ-xK-TwE" id="lro-ao-fGG">
-                <rect key="frame" x="0.0" y="0.0" width="423" height="135"/>
-                <autoresizingMask key="autoresizingMask"/>
-                <subviews>
-                    <stackView opaque="NO" contentMode="scaleToFill" alignment="top" translatesAutoresizingMaskIntoConstraints="NO" id="Jdk-ai-msw">
-                        <rect key="frame" x="68.666666666666657" y="8" width="346.33333333333337" height="79"/>
-                        <subviews>
-                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="dhX-Ki-HgL">
-                                <rect key="frame" x="0.0" y="0.0" width="266.33333333333331" height="64"/>
-                                <subviews>
-                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="الخبز الفرنسي" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GrO-5M-9Sj">
-                                        <rect key="frame" x="0.0" y="0.0" width="266.33333333333331" height="19.333333333333332"/>
-                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
-                                        <color key="textColor" name="AccentColor"/>
-                                        <nil key="highlightedColor"/>
-                                    </label>
-                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="يتميز الخبز الفرنسي بقشرة خارجية رقيقة ومقرمشة، تكون ذهبية اللون." textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Qep-Bl-1U4">
-                                        <rect key="frame" x="0.0" y="23.333333333333332" width="266.33333333333331" height="40.666666666666671"/>
-                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                        <color key="textColor" red="0.38823529410000002" green="0.38823529410000002" blue="0.38823529410000002" alpha="1" colorSpace="calibratedRGB"/>
-                                        <nil key="highlightedColor"/>
-                                    </label>
-                                </subviews>
-                            </stackView>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ItemPhotoes" translatesAutoresizingMaskIntoConstraints="NO" id="YkW-9f-w2G">
-                                <rect key="frame" x="266.33333333333331" y="0.0" width="80" height="60"/>
-                                <constraints>
-                                    <constraint firstAttribute="height" constant="60" id="H5K-kv-9fe"/>
-                                    <constraint firstAttribute="width" secondItem="YkW-9f-w2G" secondAttribute="height" multiplier="4:3" id="Xz7-de-oTn"/>
-                                </constraints>
-                            </imageView>
-                        </subviews>
-                    </stackView>
-                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="pqx-Hf-Oie">
-                        <rect key="frame" x="159.66666666666666" y="95" width="103.99999999999997" height="32"/>
-                        <subviews>
-                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="6ye-O0-gSA">
-                                <rect key="frame" x="0.0" y="0.0" width="32" height="32"/>
-                                <color key="backgroundColor" name="AccentColor"/>
-                                <constraints>
-                                    <constraint firstAttribute="width" secondItem="6ye-O0-gSA" secondAttribute="height" multiplier="1:1" id="lMI-4h-w7k"/>
-                                </constraints>
-                                <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="plain" image="minus" catalog="system">
-                                    <color key="baseForegroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
-                                </buttonConfiguration>
-                                <connections>
-                                    <action selector="minusTapped:" destination="YbZ-xK-TwE" eventType="touchUpInside" id="9Oy-Ap-AnV"/>
-                                </connections>
-                            </button>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KMP-fJ-EoP">
-                                <rect key="frame" x="36" y="0.0" width="32" height="32"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                <color key="textColor" red="0.81568627449999997" green="0.50196078430000002" blue="0.1843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                <nil key="highlightedColor"/>
-                            </label>
-                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="JT4-Nk-y1b">
-                                <rect key="frame" x="72" y="0.0" width="32" height="32"/>
-                                <color key="backgroundColor" name="AccentColor"/>
-                                <constraints>
-                                    <constraint firstAttribute="height" constant="32" id="24I-Yw-WFP"/>
-                                    <constraint firstAttribute="width" secondItem="JT4-Nk-y1b" secondAttribute="height" multiplier="1:1" id="e1v-xl-Sfb"/>
-                                </constraints>
-                                <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="plain" image="plus" catalog="system">
-                                    <color key="baseForegroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
-                                </buttonConfiguration>
-                                <connections>
-                                    <action selector="plusTapped:" destination="YbZ-xK-TwE" eventType="touchUpInside" id="I0H-os-IMv"/>
-                                </connections>
-                            </button>
-                        </subviews>
-                    </stackView>
-                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gqH-2N-mDM">
-                        <rect key="frame" x="7.9999999999999964" y="8" width="52.666666666666657" height="32"/>
-                        <subviews>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="20ر.س" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gn9-9R-9ud">
-                                <rect key="frame" x="4" y="7" width="44.666666666666664" height="18"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
-                                <nil key="textColor"/>
-                                <nil key="highlightedColor"/>
-                            </label>
-                        </subviews>
-                        <color key="backgroundColor" name="AccentColor"/>
-                        <constraints>
-                            <constraint firstAttribute="trailing" secondItem="gn9-9R-9ud" secondAttribute="trailing" constant="4" id="RSu-wf-SgA"/>
-                            <constraint firstItem="gn9-9R-9ud" firstAttribute="centerY" secondItem="gqH-2N-mDM" secondAttribute="centerY" id="TMI-z1-5Vs"/>
-                            <constraint firstItem="gn9-9R-9ud" firstAttribute="centerX" secondItem="gqH-2N-mDM" secondAttribute="centerX" id="jlX-bb-euX"/>
-                            <constraint firstAttribute="height" constant="32" id="tC0-2k-FbS"/>
-                        </constraints>
-                    </view>
-                </subviews>
-                <color key="backgroundColor" red="0.9765625" green="0.9765625" blue="0.9765625" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
-                <constraints>
-                    <constraint firstItem="Jdk-ai-msw" firstAttribute="leading" secondItem="gqH-2N-mDM" secondAttribute="trailing" constant="8" id="B1q-kD-A8i"/>
-                    <constraint firstItem="pqx-Hf-Oie" firstAttribute="top" secondItem="Jdk-ai-msw" secondAttribute="bottom" constant="8" id="GIw-uC-U9c"/>
-                    <constraint firstItem="Jdk-ai-msw" firstAttribute="top" secondItem="lro-ao-fGG" secondAttribute="top" constant="8" id="LK6-Nc-AOX"/>
-                    <constraint firstItem="gqH-2N-mDM" firstAttribute="leading" secondItem="lro-ao-fGG" secondAttribute="leading" constant="8" id="NGf-Yh-nCW"/>
-                    <constraint firstItem="pqx-Hf-Oie" firstAttribute="centerX" secondItem="lro-ao-fGG" secondAttribute="centerX" id="Qyf-Ys-jok"/>
-                    <constraint firstAttribute="bottom" secondItem="pqx-Hf-Oie" secondAttribute="bottom" constant="8" id="XSj-lj-Bf3"/>
-                    <constraint firstAttribute="trailing" secondItem="Jdk-ai-msw" secondAttribute="trailing" constant="8" id="a97-3e-ikh"/>
-                    <constraint firstItem="gqH-2N-mDM" firstAttribute="top" secondItem="lro-ao-fGG" secondAttribute="top" constant="8" id="wTm-NU-WVS"/>
-                </constraints>
-            </tableViewCellContentView>
-            <viewLayoutGuide key="safeArea" id="GsG-Ka-Bxe"/>
-            <connections>
-                <outlet property="quantityLabel" destination="KMP-fJ-EoP" id="zpI-1J-FSz"/>
-            </connections>
-            <point key="canvasLocation" x="-226.71755725190837" y="137.67605633802819"/>
+            <point key="canvasLocation" x="-216.03053435114504" y="137.67605633802819"/>
         </tableViewCell>
     </objects>
     <resources>
         <image name="ItemPhotoes" width="101" height="101"/>
-        <image name="minus" catalog="system" width="128" height="26"/>
-        <image name="plus" catalog="system" width="128" height="113"/>
+        <image name="minusButton" width="26" height="26"/>
+        <image name="plusButton" width="26" height="26"/>
         <namedColor name="AccentColor">
             <color red="0.81599998474121094" green="0.50199997425079346" blue="0.18400000035762787" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
     </resources>
 </document>
