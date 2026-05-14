@@ -15,7 +15,7 @@ class CartVC: UIViewController {
     @IBOutlet weak var delivery: UIButton!
     @IBOutlet weak var pickUp: UIButton!
     @IBOutlet weak var pickupBranch: UITextField!
-    
+    @IBOutlet weak var PickupStackView: UIStackView!
     //MARK: - properties
     private let picker = UIPickerView()
     private var branches = ["Cairo","Alex","Mahallah","Los Angeles"]
@@ -64,9 +64,6 @@ class CartVC: UIViewController {
         delivery.isSelected = true
     }
 }
-
-
-
 
 //MARK: - tableView
 extension CartVC: UITableViewDelegate,UITableViewDataSource{

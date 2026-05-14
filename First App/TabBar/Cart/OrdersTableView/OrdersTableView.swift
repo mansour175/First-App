@@ -8,10 +8,10 @@
 import UIKit
 
 class OrdersTableView: UITableViewCell {
+    
     //MARK: - outlets
     @IBOutlet weak var itemPhoto: UIImageView!
     @IBOutlet weak var quantityLabel: UILabel!
-    
     @IBOutlet weak var priceContainerView: UIView!
     @IBOutlet weak var quantityContainerView: UIView!
     
@@ -31,11 +31,13 @@ class OrdersTableView: UITableViewCell {
         priceContainerView.layer.maskedCorners = [.layerMinXMinYCorner,.layerMaxXMaxYCorner]
         priceContainerView.layer.cornerRadius = 8
     }
+    
     @IBAction func plusTapped(_ sender: Any) {
         numOfOders += 1
         quantityLabel.text = "\(numOfOders)"
         
     }
+    
     @IBAction func minusTapped(_ sender: Any) {
         if numOfOders > 1 {
             numOfOders -= 1
