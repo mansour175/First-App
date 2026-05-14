@@ -54,13 +54,13 @@
                     </constraints>
                 </view>
                 <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cHv-FR-JUn">
-                    <rect key="frame" x="0.0" y="150" width="393" height="782"/>
+                    <rect key="frame" x="0.0" y="150" width="393" height="938"/>
                     <subviews>
                         <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="LfY-Z0-aJe">
-                            <rect key="frame" x="0.0" y="0.0" width="393" height="782"/>
+                            <rect key="frame" x="0.0" y="0.0" width="393" height="938"/>
                             <subviews>
                                 <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="28" translatesAutoresizingMaskIntoConstraints="NO" id="Ipn-IM-cuy">
-                                    <rect key="frame" x="16" y="16" width="361" height="734"/>
+                                    <rect key="frame" x="16" y="16" width="361" height="890"/>
                                     <subviews>
                                         <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="PxX-wQ-ESg">
                                             <rect key="frame" x="0.0" y="0.0" width="361" height="150"/>
@@ -234,7 +234,7 @@
                                                                     </constraints>
                                                                 </imageView>
                                                                 <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="WDG-93-CMK">
-                                                                    <rect key="frame" x="28" y="0.0" width="329" height="96"/>
+                                                                    <rect key="frame" x="28" y="0.0" width="329" height="50"/>
                                                                     <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                                                                     <color key="textColor" systemColor="labelColor"/>
                                                                     <fontDescription key="fontDescription" type="system" pointSize="14"/>
@@ -299,6 +299,10 @@
                                                 </view>
                                             </subviews>
                                         </stackView>
+                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Wst-nc-T3y">
+                                            <rect key="frame" x="0.0" y="762" width="361" height="128"/>
+                                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                        </view>
                                     </subviews>
                                 </stackView>
                             </subviews>

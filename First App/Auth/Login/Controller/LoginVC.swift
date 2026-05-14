@@ -32,8 +32,8 @@ class LoginVC: UIViewController {
     }
     
     @IBAction func guest(_ sender: Any) {
-         let CartVC = CartVC(nibName: "CartVC", bundle: nil)
-        navigationController?.pushViewController(CartVC, animated: true)
+        let tabBar = TabBarVC()
+        navigationController?.setViewControllers([tabBar], animated: true)
     }
 }
 

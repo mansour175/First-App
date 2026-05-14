@@ -15,14 +15,14 @@ class CreatingNewAccount: UIViewController {
     @IBOutlet weak var countryCodeContainerView: UIView!
     
     //MARK: - properties
+    
     private let citiesPickerView = UIPickerView()
     private var Cities: [String] = ["Mahalla","los Angeles","New York","London"]
+    var selectedCode = ""
     
     override func viewDidLoad() {
         super.viewDidLoad()
-        
         citiesPickerConfigration()
-        
     }
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
@@ -51,10 +51,17 @@ class CreatingNewAccount: UIViewController {
     
     @IBAction func signUpPressed(_ sender: Any) {
         let VC = VerifyPhoneNumber(nibName: "VerifyPhoneNumber", bundle: nil)
-        VC.phoneNumber = phoneTF.text
+        guard let number = phoneTF.text else{return}
+        VC.phoneNumber = selectedCode + number
         navigationController?.pushViewController(VC, animated: true)
     }
     
+}
+
+extension CreatingNewAccount: CountryPickerViewDelegate{
+    func countryPickerView(_ countryPickerView: CountryPickerView, didSelectCountry country: Country) {
+        selectedCode = country.phoneCode
+    }
 }
 
 
