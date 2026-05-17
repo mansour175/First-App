@@ -27,9 +27,7 @@ class CartVC: UIViewController {
         picker.dataSource = self
         
         normalOrder.isSelected = true
-        scheduledOrder.isSelected = false
         pickUp.isSelected = true
-        delivery.isSelected = false
         
         //MARK: -  tableView
         tableViewConfigration()
@@ -55,13 +53,13 @@ class CartVC: UIViewController {
     }
     
     @IBAction func pickUpTapped(_ sender: UIButton) {
-        pickUp.isSelected = true
+        sender.isSelected.toggle()
         delivery.isSelected = false
     }
     
     @IBAction func deliveryTapped(_ sender: UIButton) {
+        sender.isSelected.toggle()
         pickUp.isSelected = false
-        delivery.isSelected = true
     }
 }
 

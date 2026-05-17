@@ -24,10 +24,10 @@
                     <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                     <subviews>
                         <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ECS-FL-Uvt">
-                            <rect key="frame" x="0.0" y="0.0" width="393" height="622"/>
+                            <rect key="frame" x="0.0" y="0.0" width="393" height="606"/>
                             <subviews>
                                 <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="99R-rH-dga" customClass="UICustomView" customModule="First_App" customModuleProvider="target">
-                                    <rect key="frame" x="16" y="32" width="91.666666666666671" height="30"/>
+                                    <rect key="frame" x="16" y="16" width="91.666666666666671" height="30"/>
                                     <subviews>
                                         <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ms0-UC-WdV">
                                             <rect key="frame" x="5" y="5" width="81.666666666666671" height="20"/>
@@ -54,7 +54,7 @@
                                     </constraints>
                                 </view>
                                 <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="24" translatesAutoresizingMaskIntoConstraints="NO" id="OSe-rx-dg4">
-                                    <rect key="frame" x="16" y="94" width="361" height="496"/>
+                                    <rect key="frame" x="16" y="78" width="361" height="496"/>
                                     <subviews>
                                         <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Image" translatesAutoresizingMaskIntoConstraints="NO" id="RYG-ej-vmw">
                                             <rect key="frame" x="0.0" y="0.0" width="361" height="144"/>
@@ -99,22 +99,22 @@
                                                     <rect key="frame" x="0.0" y="37" width="361" height="50"/>
                                                     <subviews>
                                                         <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="yfy-QZ-geL">
-                                                            <rect key="frame" x="87" y="0.0" width="1" height="50"/>
+                                                            <rect key="frame" x="104" y="0.0" width="1" height="50"/>
                                                             <color key="backgroundColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                             <constraints>
                                                                 <constraint firstAttribute="width" constant="1" id="Cwu-gH-5Rv"/>
                                                             </constraints>
                                                         </view>
                                                         <stackView opaque="NO" contentMode="scaleToFill" distribution="fillProportionally" spacing="2" translatesAutoresizingMaskIntoConstraints="NO" id="M8o-3x-VRZ">
-                                                            <rect key="frame" x="93" y="5" width="266" height="40"/>
+                                                            <rect key="frame" x="107" y="5" width="252" height="40"/>
                                                             <subviews>
                                                                 <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="ادخل رقم جوالك" textAlignment="right" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="JGN-kX-xjJ">
-                                                                    <rect key="frame" x="0.0" y="0.0" width="224" height="40"/>
+                                                                    <rect key="frame" x="0.0" y="0.0" width="210" height="40"/>
                                                                     <fontDescription key="fontDescription" type="system" pointSize="13"/>
                                                                     <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
                                                                 </textField>
-                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="PhoneSympol" translatesAutoresizingMaskIntoConstraints="NO" id="oPU-XZ-E4c">
-                                                                    <rect key="frame" x="226" y="0.0" width="40" height="40"/>
+                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="PhoneSymbol" translatesAutoresizingMaskIntoConstraints="NO" id="oPU-XZ-E4c">
+                                                                    <rect key="frame" x="212" y="0.0" width="40" height="40"/>
                                                                     <constraints>
                                                                         <constraint firstAttribute="width" secondItem="oPU-XZ-E4c" secondAttribute="height" multiplier="1:1" id="rRH-U7-JYd"/>
                                                                     </constraints>
@@ -122,13 +122,16 @@
                                                             </subviews>
                                                         </stackView>
                                                         <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="TyJ-4w-0sq" customClass="CountryPickerView" customModule="CountryPickerView">
-                                                            <rect key="frame" x="2" y="2" width="83" height="46"/>
+                                                            <rect key="frame" x="2" y="2" width="100" height="46"/>
                                                             <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="width" constant="100" id="lOQ-L4-q2h"/>
+                                                            </constraints>
                                                         </view>
                                                     </subviews>
                                                     <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                                                     <constraints>
-                                                        <constraint firstItem="M8o-3x-VRZ" firstAttribute="leading" secondItem="yfy-QZ-geL" secondAttribute="trailing" constant="5" id="7wg-mY-lsi"/>
+                                                        <constraint firstItem="M8o-3x-VRZ" firstAttribute="leading" secondItem="yfy-QZ-geL" secondAttribute="trailing" constant="2" id="7wg-mY-lsi"/>
                                                         <constraint firstItem="yfy-QZ-geL" firstAttribute="leading" secondItem="TyJ-4w-0sq" secondAttribute="trailing" constant="2" id="B7a-Wm-Leb"/>
                                                         <constraint firstItem="TyJ-4w-0sq" firstAttribute="top" secondItem="oUE-2U-Xzp" secondAttribute="top" constant="2" id="PJI-mf-Bqm"/>
                                                         <constraint firstItem="M8o-3x-VRZ" firstAttribute="top" secondItem="oUE-2U-Xzp" secondAttribute="top" constant="5" id="b7I-DX-vXa"/>
@@ -218,7 +221,7 @@
                             <constraints>
                                 <constraint firstItem="99R-rH-dga" firstAttribute="leading" secondItem="ECS-FL-Uvt" secondAttribute="leading" constant="16" id="07S-QM-Bls"/>
                                 <constraint firstItem="OSe-rx-dg4" firstAttribute="leading" secondItem="ECS-FL-Uvt" secondAttribute="leading" constant="16" id="1UZ-bT-9Ae"/>
-                                <constraint firstItem="99R-rH-dga" firstAttribute="top" secondItem="ECS-FL-Uvt" secondAttribute="top" constant="32" id="3W4-5U-ylJ"/>
+                                <constraint firstItem="99R-rH-dga" firstAttribute="top" secondItem="ECS-FL-Uvt" secondAttribute="top" constant="16" id="3W4-5U-ylJ"/>
                                 <constraint firstItem="OSe-rx-dg4" firstAttribute="top" secondItem="99R-rH-dga" secondAttribute="bottom" constant="32" id="erB-Dd-WgE"/>
                                 <constraint firstAttribute="trailing" secondItem="OSe-rx-dg4" secondAttribute="trailing" constant="16" id="qRA-XW-sbf"/>
                                 <constraint firstAttribute="bottom" secondItem="OSe-rx-dg4" secondAttribute="bottom" constant="32" id="vW3-ka-bLn"/>
@@ -249,7 +252,7 @@
     <resources>
         <image name="Earth" width="21.666666030883789" height="22"/>
         <image name="Image" width="218.66667175292969" height="145.66667175292969"/>
-        <image name="PhoneSympol" width="14" height="20"/>
+        <image name="PhoneSymbol" width="14" height="20"/>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>

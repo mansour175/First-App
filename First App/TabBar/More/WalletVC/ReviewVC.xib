@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="ReviewVC" customModule="First_App" customModuleProvider="target">
+            <connections>
+                <outlet property="tableView" destination="l85-RX-pgb" id="3fo-oq-IMJ"/>
+                <outlet property="view" destination="Lhl-Cf-Ge4" id="H02-r1-Fo7"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="Lhl-Cf-Ge4">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="H47-rp-YGb">
+                    <rect key="frame" x="0.0" y="0.0" width="393" height="130"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Reviews" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="xwU-q0-Jva">
+                            <rect key="frame" x="164" y="77" width="65.333333333333314" height="21"/>
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
+                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="1ih-E5-3VD">
+                            <rect key="frame" x="8" y="57" width="61" height="61"/>
+                            <constraints>
+                                <constraint firstAttribute="width" secondItem="1ih-E5-3VD" secondAttribute="height" multiplier="1:1" id="77x-72-hdx"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="Back"/>
+                            <connections>
+                                <action selector="backTapped:" destination="-1" eventType="touchUpInside" id="Fse-tu-FM5"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" name="AccentColor"/>
+                    <constraints>
+                        <constraint firstItem="xwU-q0-Jva" firstAttribute="centerX" secondItem="H47-rp-YGb" secondAttribute="centerX" id="4rL-Bg-2BI"/>
+                        <constraint firstAttribute="height" constant="130" id="58b-Nl-eah"/>
+                        <constraint firstItem="1ih-E5-3VD" firstAttribute="leading" secondItem="H47-rp-YGb" secondAttribute="leading" constant="8" id="fN7-8W-zXZ"/>
+                        <constraint firstAttribute="bottom" secondItem="xwU-q0-Jva" secondAttribute="bottom" constant="32" id="kbR-Mg-NP9"/>
+                        <constraint firstAttribute="bottom" secondItem="1ih-E5-3VD" secondAttribute="bottom" constant="12" id="qJv-Fu-x88"/>
+                        <constraint firstItem="1ih-E5-3VD" firstAttribute="centerY" secondItem="xwU-q0-Jva" secondAttribute="centerY" id="rwe-F3-mSs"/>
+                    </constraints>
+                </view>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="l85-RX-pgb">
+                    <rect key="frame" x="0.0" y="130" width="393" height="722"/>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                </tableView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="L84-tL-rZ1"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="l85-RX-pgb" secondAttribute="bottom" id="BCo-kU-HNc"/>
+                <constraint firstItem="H47-rp-YGb" firstAttribute="leading" secondItem="L84-tL-rZ1" secondAttribute="leading" id="Bmb-TF-hCj"/>
+                <constraint firstItem="H47-rp-YGb" firstAttribute="top" secondItem="Lhl-Cf-Ge4" secondAttribute="top" id="Okd-T4-uwp"/>
+                <constraint firstItem="H47-rp-YGb" firstAttribute="trailing" secondItem="L84-tL-rZ1" secondAttribute="trailing" id="QIT-3f-m1u"/>
+                <constraint firstItem="l85-RX-pgb" firstAttribute="trailing" secondItem="L84-tL-rZ1" secondAttribute="trailing" id="aCR-lX-lV0"/>
+                <constraint firstItem="l85-RX-pgb" firstAttribute="leading" secondItem="L84-tL-rZ1" secondAttribute="leading" id="cNi-me-A8z"/>
+                <constraint firstItem="l85-RX-pgb" firstAttribute="top" secondItem="H47-rp-YGb" secondAttribute="bottom" id="pmr-az-Gsg"/>
+            </constraints>
+            <point key="canvasLocation" x="-706.10687022900765" y="144.36619718309859"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="Back" width="41" height="41"/>
+        <namedColor name="AccentColor">
+            <color red="0.81599998474121094" green="0.50199997425079346" blue="0.18400000035762787" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

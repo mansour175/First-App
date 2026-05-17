@@ -9,14 +9,7 @@
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <objects>
-        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="OrdersTableView" customModule="First_App" customModuleProvider="target">
-            <connections>
-                <outlet property="itemPhoto" destination="jtu-Qb-Raw" id="jEw-Gd-NrC"/>
-                <outlet property="priceContainerView" destination="0Nw-1R-QFh" id="Vdo-am-d2V"/>
-                <outlet property="quantityContainerView" destination="5nO-Oi-vAg" id="YEL-fJ-jcm"/>
-                <outlet property="quantityLabel" destination="Gko-Xi-lkg" id="jbk-bd-AYK"/>
-            </connections>
-        </placeholder>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="OrdersTableView" customModule="First_App" customModuleProvider="target"/>
         <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
         <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="OrdersTableView" rowHeight="135" id="KGk-i7-Jjw" customClass="OrdersTableView" customModule="First_App" customModuleProvider="target">
             <rect key="frame" x="0.0" y="0.0" width="437" height="135"/>
@@ -67,7 +60,6 @@
                                     <color key="baseForegroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
                                 </buttonConfiguration>
                                 <connections>
-                                    <action selector="minusTapped:" destination="-1" eventType="touchUpInside" id="jdv-6k-ItL"/>
                                     <action selector="minusTapped:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="tDm-X2-u7o"/>
                                 </connections>
                             </button>
@@ -98,7 +90,6 @@
                                     <color key="baseForegroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
                                 </buttonConfiguration>
                                 <connections>
-                                    <action selector="plusTapped:" destination="-1" eventType="touchUpInside" id="Da5-uX-1qS"/>
                                     <action selector="plusTapped:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="nP3-Vp-lEC"/>
                                 </connections>
                             </button>

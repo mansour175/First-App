@@ -26,8 +26,8 @@ class OrdersTableView: UITableViewCell {
     
     private func configureUI(){
         itemPhoto.layer.cornerRadius = 8
-        quantityLabel.layer.borderWidth = 1
-        quantityLabel.layer.borderColor = UIColor.gray.cgColor
+        quantityContainerView.layer.borderWidth = 1
+        quantityContainerView.layer.borderColor = UIColor.lightGray.cgColor
         priceContainerView.layer.maskedCorners = [.layerMinXMinYCorner,.layerMaxXMaxYCorner]
         priceContainerView.layer.cornerRadius = 8
     }

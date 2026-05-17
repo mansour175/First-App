@@ -107,7 +107,7 @@
                                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                                     <textInputTraits key="textInputTraits"/>
                                                                 </textField>
-                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="PersonSympol" translatesAutoresizingMaskIntoConstraints="NO" id="ZNY-WA-g5O">
+                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="PersonSymbol" translatesAutoresizingMaskIntoConstraints="NO" id="ZNY-WA-g5O">
                                                                     <rect key="frame" x="309" y="0.0" width="40" height="40"/>
                                                                     <constraints>
                                                                         <constraint firstAttribute="width" secondItem="ZNY-WA-g5O" secondAttribute="height" multiplier="1:1" id="L9C-pv-HjX"/>
@@ -153,7 +153,7 @@
                                                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                                     <textInputTraits key="textInputTraits" keyboardType="phonePad"/>
                                                                 </textField>
-                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="PhoneSympol" translatesAutoresizingMaskIntoConstraints="NO" id="c5U-5e-zdA">
+                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="PhoneSymbol" translatesAutoresizingMaskIntoConstraints="NO" id="c5U-5e-zdA">
                                                                     <rect key="frame" x="214" y="0.0" width="40" height="40"/>
                                                                     <constraints>
                                                                         <constraint firstAttribute="width" secondItem="c5U-5e-zdA" secondAttribute="height" multiplier="1:1" id="md7-Lu-v3R"/>
@@ -405,8 +405,8 @@
         <image name="Earth" width="21.666666030883789" height="22"/>
         <image name="Envelope" width="17.666666030883789" height="14.333333015441895"/>
         <image name="Image" width="218.66667175292969" height="145.66667175292969"/>
-        <image name="PersonSympol" width="17" height="19"/>
-        <image name="PhoneSympol" width="14" height="20"/>
+        <image name="PersonSymbol" width="17" height="19"/>
+        <image name="PhoneSymbol" width="14" height="20"/>
         <image name="checkmark.square.fill" catalog="system" width="128" height="114"/>
         <image name="chevron.down.circle" catalog="system" width="128" height="123"/>
         <image name="square" catalog="system" width="128" height="114"/>
